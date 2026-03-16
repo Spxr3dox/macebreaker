@@ -125,4 +125,4 @@ Output: `build/libs/pvp-utils-1.0.0.jar`
 
 ---
 
-*MaceBreaker — Made for Fabric 1.21.4 by Zhenya*
+*MaceBreaker — Made for Fabric 1.21.4 by Spaxer*
