@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.macebreaker.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AttackMixin",
+    "KeyBindingAccessor",
+    "WtapMixin",
+    "SprintMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

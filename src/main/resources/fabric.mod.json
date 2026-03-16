@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "macebreaker",
+  "version": "1.0.0",
+  "name": "MaceBreaker",
+  "description": "MaceBreaker — PvP utility mod for Fabric 1.21.4",
+  "authors": ["Zhenya"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.macebreaker.PvpUtilsMod"
+    ]
+  },
+  "mixins": [
+    "macebreaker.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
